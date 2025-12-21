@@ -2,4 +2,4 @@
 
 This is my first Git Repository.
 <br>
-Author - Rohit Rahangdale (Pawar)
+Author - Rohit Rahangdale (Student)
